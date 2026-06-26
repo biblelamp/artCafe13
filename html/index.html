@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art Café 13 — připravujeme se</title>
+  <meta name="description" content="Art Café 13 — brzy otevíráme. Sledujte nás.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream: #F5F0E8;
+      --ink:   #1A1714;
+      --muted: #7A736A;
+      --accent:#C8502A;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'Georgia', serif;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 480px;
+    }
+
+    .number {
+      font-size: clamp(5rem, 18vw, 9rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--accent);
+      letter-spacing: -0.04em;
+    }
+
+    h1 {
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-top: 0.25rem;
+      color: var(--ink);
+    }
+
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: var(--accent);
+      margin: 2rem auto;
+    }
+
+    .tagline {
+      font-size: 1rem;
+      color: var(--muted);
+      line-height: 1.7;
+      font-style: italic;
+    }
+
+    .domain {
+      margin-top: 2.5rem;
+      font-family: 'Courier New', monospace;
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="number" aria-hidden="true">13</div>
+    <h1>Art Café</h1>
+    <div class="divider"></div>
+    <p class="tagline">Brzy otevíráme.<br>Těšíme se na vás.</p>
+    <p class="domain">artcafe13.cz</p>
+  </main>
+</body>
+</html>
