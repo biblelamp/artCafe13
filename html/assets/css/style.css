@@ -317,7 +317,10 @@ body {
 .menu-card p { font-size: 0.8rem; opacity: 0.55; line-height: 1.5; margin: 0; }
 
 /* ---------- Контакты ---------- */
-.contacts-section { background: var(--cafe-dark3); }
+.contacts-section { 
+  background: var(--cafe-dark3);
+  padding-bottom: 1rem;
+}
 .contacts-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -326,24 +329,43 @@ body {
   margin: 2.5rem auto 0;
   align-items: start;
 }
+/* сетка для страницы контактов — 4 блока в ряд */
+.contacts-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
 .contact-item { display: flex; gap: 1rem; margin-bottom: 1.5rem; align-items: flex-start; }
 .contact-item i { font-size: 1.2rem; color: var(--cafe-gold); margin-top: 0.15rem; flex-shrink: 0; }
 .contact-item .ci-label { font-size: 0.82rem; opacity: 0.5; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.2rem; }
 .contact-item .ci-value { font-size: 0.95rem; opacity: 0.9; }
-.map-placeholder {
-  background: var(--cafe-mid);
-  border-radius: 3px;
-  height: 240px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid rgba(212,168,83,0.15);
-  flex-direction: column;
-  gap: 0.75rem;
-  color: rgba(245,237,220,0.25);
+
+/* карта на всю ширину */
+.map-fullwidth {
+  width: 100%;
+  height: 480px;
+  padding: 0 4rem 3rem;
+  box-sizing: border-box;  
 }
-.map-placeholder i { font-size: 2.5rem; }
-.map-placeholder span { font-size: 0.8rem; letter-spacing: 0.1em; }
+.map-fullwidth iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* карта в блоке контактов на главной */
+.map-wrapper {
+  border-radius: 3px;
+  height: 280px;
+  overflow: hidden;
+  border: 1px solid rgba(212,168,83,0.25);
+}
+.map-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
 
 /* ---------- Footer ---------- */
 .cafe-footer {
@@ -370,4 +392,6 @@ body {
   .contacts-grid { grid-template-columns: 1fr; gap: 2rem; }
   .menu-grid { grid-template-columns: 1fr; }
   .hero-bg-number { display: none; }
+  .contacts-info-grid { grid-template-columns: 1fr 1fr; }
+  .map-fullwidth { height: 320px; }
 }

@@ -5,7 +5,7 @@
   <div class="footer-logo">Арт Кафе <span>13</span></div>
 
   <div class="social-icons">
-    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+    <a href="https://www.instagram.com/artcafe13cz/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
     <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
     <a href="mailto:polshinaliydmila@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
   </div>
