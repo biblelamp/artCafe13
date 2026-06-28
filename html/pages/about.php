@@ -1,9 +1,16 @@
 <?php // pages/about.php ?>
-<section class="cafe-section" style="min-height:60vh; display:flex; align-items:center; justify-content:center; text-align:center;">
-  <div>
-    <span class="section-eyebrow">Арт Кафе 13</span>
-    <h1 class="section-title">Страница в разработке</h1>
-    <p style="opacity:0.5; margin:1rem 0;">Раздел «about» скоро будет готов.</p>
-    <a href="index.php" class="btn-cafe-outline">← На главную</a>
+
+<section class="cafe-section about-section">
+  <div class="about-grid">
+    <div class="about-text">
+      <span class="section-eyebrow"><?= t('about_sub') ?></span>
+      <h1 class="section-title"><?= t('about_title') ?></h1>
+      <div class="ornament" style="justify-content:flex-start;">✦ · ✦</div>
+      <p><?= t('about_p1') ?></p>
+      <p><?= t('about_p2') ?></p>
+    </div>
+    <div class="about-image">
+      <img src="<?= basePath() ?>/assets/img/about.jpg" alt="<?= t('about_img_alt') ?>">
+    </div>
   </div>
 </section>

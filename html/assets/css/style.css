@@ -270,21 +270,23 @@ body {
   margin: 0 auto;
   align-items: center;
 }
-.about-text p { opacity: 0.82; line-height: 1.85; margin-bottom: 1rem; font-size: 0.95rem; }
-.about-image {
-  background: var(--cafe-mid);
-  border-radius: 3px;
-  height: 300px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid rgba(212,168,83,0.15);
-  flex-direction: column;
-  gap: 0.75rem;
-  color: rgba(245,237,220,0.25);
+.about-text p { 
+  opacity: 0.82; 
+  line-height: 1.85; 
+  margin-bottom: 1rem; 
+  font-size: 0.95rem; 
 }
-.about-image i { font-size: 3rem; }
-.about-image span { font-size: 0.8rem; letter-spacing: 0.1em; }
+.about-image {
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid rgba(212,168,83,0.15);
+}
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 
 /* ---------- Меню-превью ---------- */
 .menu-preview { background: var(--cafe-dark); text-align: center; }

@@ -4,7 +4,7 @@
 <section class="hero">
   <div class="hero-bg-number">13</div>
 
-  <img src="assets/img/logo.jpg" alt="Арт Кафе 13" class="hero-logo">
+  <img src="<?= basePath() ?>/assets/img/logo.jpg" alt="Арт Кафе 13" class="hero-logo">
 
   <p class="hero-eyebrow">
     <i class="bi bi-palette"></i>&nbsp;&nbsp;<?= t('hero_city') ?>
@@ -42,8 +42,7 @@
       </a>
     </div>
     <div class="about-image">
-      <i class="bi bi-image"></i>
-      <span><?= t('about_img_alt') ?></span>
+      <img src="<?= basePath() ?>/assets/img/about.jpg" alt="<?= t('about_img_alt') ?>">
     </div>
   </div>
 </section>

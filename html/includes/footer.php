@@ -1,12 +1,12 @@
 <?php // includes/footer.php ?>
 
 <footer class="cafe-footer">
-  <img src="assets/img/logo.jpg" alt="Арт Кафе 13" class="footer-logo-img">
+  <img src="<?= basePath() ?>/assets/img/logo.jpg" alt="Арт Кафе 13" class="footer-logo-img">
   <div class="footer-logo">Арт Кафе <span>13</span></div>
 
   <div class="social-icons">
-    <a href="https://www.instagram.com/artcafe13cz/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+    <a href="https://instagram.com/artcafe13cz/" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+    <a href="https://facebook.com/artcafe13" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
     <a href="mailto:polshinaliydmila@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
   </div>
 
@@ -21,6 +21,6 @@
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="<?= basePath() ?>/assets/js/main.js"></script>
 </body>
 </html>

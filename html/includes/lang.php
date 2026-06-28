@@ -1,45 +1,106 @@
 <?php
-// Доступные языки
+// =============================================
+// includes/lang.php — система языков
+// URL-структура:
+//   /              → ru, home
+//   /menu          → ru, menu
+//   /en/           → en, home
+//   /en/menu       → en, menu
+//   /cs/contacts   → cs, contacts
+// =============================================
+
 define('AVAILABLE_LANGS', ['ru', 'cs', 'en']);
-define('DEFAULT_LANG', 'ru');
+define('DEFAULT_LANG',    'cs');
+define('AVAILABLE_PAGES', ['home', 'menu', 'gallery', 'about', 'contacts']);
 
 session_start();
 
-// Установка языка
-if (isset($_GET['lang']) && in_array($_GET['lang'], AVAILABLE_LANGS)) {
-    $_SESSION['lang'] = $_GET['lang'];
+// ---------- Парсим URI ----------
+$requestUri  = $_SERVER['REQUEST_URI'];
+
+// Убираем query string и leading slash
+$path = parse_url($requestUri, PHP_URL_PATH);
+$path = trim($path, '/');
+
+// Убираем возможный subdirectory (если сайт не в корне)
+// Определяем базовый путь скрипта относительно корня
+$scriptDir = trim(dirname($_SERVER['SCRIPT_NAME']), '/');
+if ($scriptDir && strpos($path, $scriptDir) === 0) {
+    $path = trim(substr($path, strlen($scriptDir)), '/');
 }
 
-// Определяем текущий язык
-if (!isset($_SESSION['lang'])) {
-    $_SESSION['lang'] = DEFAULT_LANG;
+$segments = $path ? explode('/', $path) : [];
+
+// ---------- Определяем язык и страницу ----------
+$currentLang = DEFAULT_LANG;
+$currentPage = 'home';
+
+if (count($segments) === 0) {
+    // /  → ru, home
+    $currentLang = DEFAULT_LANG;
+    $currentPage = 'home';
+
+} elseif (count($segments) === 1) {
+    if (in_array($segments[0], AVAILABLE_LANGS)) {
+        // /en  → en, home
+        $currentLang = $segments[0];
+        $currentPage = 'home';
+    } elseif (in_array($segments[0], AVAILABLE_PAGES)) {
+        // /menu  → ru, menu
+        $currentLang = DEFAULT_LANG;
+        $currentPage = $segments[0];
+    }
+
+} elseif (count($segments) >= 2) {
+    if (in_array($segments[0], AVAILABLE_LANGS)) {
+        // /en/menu  → en, menu
+        $currentLang = $segments[0];
+        $currentPage = in_array($segments[1], AVAILABLE_PAGES) ? $segments[1] : 'home';
+    }
 }
 
-$currentLang = $_SESSION['lang'];
+// Сохраняем язык в сессию
+$_SESSION['lang'] = $currentLang;
 
-// Загрузка переводов
+// ---------- Загружаем переводы ----------
 $t = require __DIR__ . '/../lang/' . $currentLang . '.php';
 
-// Хелпер — выводит строку перевода
+// ---------- Хелперы ----------
+
+// Перевод строки
 function t(string $key): string {
     global $t;
-    return isset($t[$key]) ? $t[$key] : $key;
+    return $t[$key] ?? $key;
 }
 
-// Хелпер — текущая страница для подсветки активного пункта меню
-function isActive(string $page): string {
-    $current = $_GET['page'] ?? 'home';
-    return $current === $page ? 'active' : '';
-}
-
-// Хелпер — URL с нужным языком и страницей
-function langUrl(string $lang, string $page = ''): string {
-    $p = $page ? '&page=' . $page : '';
-    return '?lang=' . $lang . $p;
-}
-
-// Хелпер — URL страницы (без смены языка)
+// URL страницы на текущем языке
 function pageUrl(string $page): string {
     global $currentLang;
-    return '?page=' . $page;
+    $base = basePath();
+    if ($currentLang === DEFAULT_LANG) {
+        return $base . ($page === 'home' ? '/' : '/' . $page);
+    }
+    return $base . '/' . $currentLang . ($page === 'home' ? '' : '/' . $page);
+}
+
+// URL для смены языка (остаёмся на той же странице)
+function langUrl(string $lang): string {
+    global $currentPage;
+    $base = basePath();
+    if ($lang === DEFAULT_LANG) {
+        return $base . ($currentPage === 'home' ? '/' : '/' . $currentPage);
+    }
+    return $base . '/' . $lang . ($currentPage === 'home' ? '' : '/' . $currentPage);
+}
+
+// Базовый путь (если сайт в поддиректории)
+function basePath(): string {
+    $dir = trim(dirname($_SERVER['SCRIPT_NAME']), '/');
+    return $dir ? '/' . $dir : '';
+}
+
+// Активный пункт меню
+function isActive(string $page): string {
+    global $currentPage;
+    return $currentPage === $page ? 'active' : '';
 }
