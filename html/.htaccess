@@ -1,6 +1,9 @@
 Options -Indexes
 RewriteEngine On
 
+# generate sitemap
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
 # skip real files and folders
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

@@ -10,8 +10,8 @@ return [
     'hero_city'     => 'Прага · Praha · Prague',
     'hero_title'    => 'Art Café',
     'hero_subtitle' => 'Třináct',
-    'hero_tagline'   => 'Tady má štěstí každý',
-    'hero_btn_menu'  => 'Zobrazit nabídku',
+    'hero_tagline'   => 'Místo, kde se umění setkává s kávou',
+    'hero_btn_menu'  => 'Co nabízíme',
     'hero_btn_find'  => 'Jak nás najít',
 
     // About
@@ -25,12 +25,12 @@ return [
     // Menu
     'menu_sub'      => 'Naše nabídka',
     'menu_title'    => 'Káva, jídlo & nápoje',
-    'menu_cat1'     => 'Káva & čaj',
-    'menu_cat1_desc'=> 'Autorské nápoje, sezónní latté, vzácné druhy čaje',
-    'menu_cat2'     => 'Snídaně',
-    'menu_cat2_desc'=> 'Domácí pečivo, avokádové toasty, sezónní pokrmy',
-    'menu_cat3'     => 'Večerní nápoje',
-    'menu_cat3_desc'=> 'Autorské koktejly, víno, craftové pivo',
+    'menu_cat1'     => 'Káva',
+    'menu_cat1_desc'=> 'Espresso, cappuccino, latté, autorské nápoje v džezvě',
+    'menu_cat2'     => 'Čaj',
+    'menu_cat2_desc'=> 'Černý, zelený, bylinný, ovocný, matcha latté',
+    'menu_cat3'     => 'Jídlo',
+    'menu_cat3_desc'=> 'Snídaně, palačinky, dezerty',
     'menu_btn'      => 'Celá nabídka',
 
     // Contacts
@@ -38,11 +38,17 @@ return [
     'contacts_title'    => 'Jak nás najít',
     'contacts_address'  => 'Adresa',
     'contacts_hours'    => 'Otevírací doba',
-    'contacts_hours_val'=> 'Po–Pá: 7:00 – 19:00<br>So–Ne: 9:00 – 17:00',
+    'contacts_hours_val'=> 'Po–Pá: 8:00 – 22:00<br>So–Ne: 9:00 – 23:00',
     'contacts_phone'    => 'Telefon',
     'contacts_email'    => 'E-mail',
     'contacts_map'      => 'Mapa · Google Maps',
 
+    // Gallery
+    'gallery_sub'       => 'Galerie',
+    'gallery_title'     => 'Atmosféra kavárny',
+    'gallery_empty'     => 'Fotografie budou brzy k dispozici.',
+    'gallery_photo_alt' => 'Foto Art Café 13',
+
     // Footer
-    'footer_copy'   => '© 2026 Art Café 13 · Praha · Všechna práva vyhrazena',
+    'footer_copy'   => '© 2025 Art Café 13 · Praha · Všechna práva vyhrazena',
 ];

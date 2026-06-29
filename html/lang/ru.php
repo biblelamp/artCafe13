@@ -10,8 +10,8 @@ return [
     'hero_city'     => 'Прага · Praha · Prague',
     'hero_title'    => 'Арт Кафе',
     'hero_subtitle' => 'Тринадцать',
-    'hero_tagline'   => 'Здесь везет каждому',
-    'hero_btn_menu'  => 'Смотреть меню',
+    'hero_tagline'   => 'Место, где искусство встречает кофе',
+    'hero_btn_menu'  => 'Что мы предлагаем',
     'hero_btn_find'  => 'Как нас найти',
 
     // About
@@ -25,12 +25,12 @@ return [
     // Menu
     'menu_sub'      => 'Наше меню',
     'menu_title'    => 'Кофе, еда & напитки',
-    'menu_cat1'     => 'Кофе & чай',
-    'menu_cat1_desc'=> 'Авторские напитки, сезонные латте, редкие сорта чая',
-    'menu_cat2'     => 'Завтраки',
-    'menu_cat2_desc'=> 'Домашняя выпечка, авокадо-тосты, сезонные блюда',
-    'menu_cat3'     => 'Вечерние напитки',
-    'menu_cat3_desc'=> 'Авторские коктейли, вино, крафтовое пиво',
+    'menu_cat1'     => 'Кофе',
+    'menu_cat1_desc'=> 'Эспрессо, капучино, латте, авторские напитки в джезве',
+    'menu_cat2'     => 'Чай',
+    'menu_cat2_desc'=> 'Чёрный, зелёный, травяной, фруктовый, матча латте',
+    'menu_cat3'     => 'Еда',
+    'menu_cat3_desc'=> 'Завтраки, блины, десерты',
     'menu_btn'      => 'Полное меню',
 
     // Contacts
@@ -38,11 +38,17 @@ return [
     'contacts_title'    => 'Как нас найти',
     'contacts_address'  => 'Адрес',
     'contacts_hours'    => 'Часы работы',
-    'contacts_hours_val'=> 'Пн–Пт: 7:00 – 19:00<br>Сб–Вс: 9:00 – 17:00',
+    'contacts_hours_val'=> 'Пн–Пт: 8:00 – 22:00<br>Сб–Вс: 9:00 – 23:00',
     'contacts_phone'    => 'Телефон',
     'contacts_email'    => 'Email',
     'contacts_map'      => 'Карта · Google Maps',
 
+    // Gallery
+    'gallery_sub'       => 'Галерея',
+    'gallery_title'     => 'Атмосфера кафе',
+    'gallery_empty'     => 'Фотографии скоро появятся.',
+    'gallery_photo_alt' => 'Фото Арт Кафе 13',
+
     // Footer
-    'footer_copy'   => '© 2026 Арт Кафе 13 · Praha · Все права защищены',
+    'footer_copy'   => '© 2025 Арт Кафе 13 · Praha · Все права защищены',
 ];

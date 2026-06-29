@@ -53,18 +53,18 @@
   <h2 class="section-title" style="text-align:center;"><?= t('menu_title') ?></h2>
 
   <div class="menu-grid">
-    <a href="<?= pageUrl('menu') ?>#coffee" class="menu-card">
+    <a href="<?= pageUrl('menu') ?>" class="menu-card">
       <i class="bi bi-cup-hot"></i>
       <h3><?= t('menu_cat1') ?></h3>
       <p><?= t('menu_cat1_desc') ?></p>
     </a>
-    <a href="<?= pageUrl('menu') ?>#food" class="menu-card">
-      <i class="bi bi-egg-fried"></i>
+    <a href="<?= pageUrl('menu') ?>" class="menu-card">
+      <i class="bi bi-cup-hot-fill"></i>
       <h3><?= t('menu_cat2') ?></h3>
       <p><?= t('menu_cat2_desc') ?></p>
     </a>
-    <a href="<?= pageUrl('menu') ?>#drinks" class="menu-card">
-      <i class="bi bi-glass-cocktail"></i>
+    <a href="<?= pageUrl('menu') ?>" class="menu-card">
+      <i class="bi bi-egg-fried"></i>
       <h3><?= t('menu_cat3') ?></h3>
       <p><?= t('menu_cat3_desc') ?></p>
     </a>

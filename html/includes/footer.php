@@ -2,7 +2,7 @@
 
 <footer class="cafe-footer">
   <img src="<?= basePath() ?>/assets/img/logo.jpg" alt="Арт Кафе 13" class="footer-logo-img">
-  <div class="footer-logo">Арт Кафе <span>13</span></div>
+  <div class="footer-logo"><?= t('hero_title') ?> <span>13</span></div>
 
   <div class="social-icons">
     <a href="https://instagram.com/artcafe13cz/" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
