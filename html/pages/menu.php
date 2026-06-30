@@ -14,7 +14,14 @@ function parseMenu(string $file): array {
 
     foreach ($lines as $line) {
         $line = trim($line);
-        if (str_starts_with($line, '*')) {
+
+        if (str_starts_with($line, '***')) {
+            // Примечание к категории (проверяем раньше, чем обычный '*',
+            // иначе строки вида "*** ... – 20 czk" ошибочно распознаются как товар)
+            if ($current !== null) {
+                $categories[$current]['note'] = trim(ltrim($line, '* '));
+            }
+        } elseif (str_starts_with($line, '*')) {
             // Позиция меню
             if ($current !== null) {
                 $text = trim(ltrim($line, '* '));
@@ -26,23 +33,12 @@ function parseMenu(string $file): array {
                         'note'  => false,
                     ];
                 } else {
-                    // Строка без цены (примечание — начинается с ***)
-                    $last = count($categories[$current]['items']) - 1;
-                    if ($last >= 0 && str_starts_with($line, '***')) {
-                        $categories[$current]['note'] = trim(ltrim($line, '* '));
-                    } else {
-                        $categories[$current]['items'][] = [
-                            'name'  => $text,
-                            'price' => '',
-                            'note'  => false,
-                        ];
-                    }
+                    $categories[$current]['items'][] = [
+                        'name'  => $text,
+                        'price' => '',
+                        'note'  => false,
+                    ];
                 }
-            }
-        } elseif (str_starts_with($line, '***')) {
-            // Примечание к категории
-            if ($current !== null) {
-                $categories[$current]['note'] = trim(ltrim($line, '* '));
             }
         } elseif (!empty($line)) {
             // Новая категория
@@ -59,19 +55,19 @@ $menu = parseMenu($menuFile);
 $icons = [
     // ru
     'Кофе'     => 'bi-cup-hot',
-    'Чай (чашка/чайник)' => 'bi-cup-hot-fill',
+    'Чай'      => 'bi-cup-hot-fill',
     'Завтраки' => 'bi-egg-fried',
     'Блины'    => 'bi-circle',
     'Десерты'  => 'bi-star',
     // cs
-    'Káva'       => 'bi-cup-hot',
-    'Čaj (šálek/konvička)' => ' bi-cup-hot-fill',
-    'Snídaně'    => 'bi-egg-fried',
-    'Palačinky'  => 'bi-circle',
-    'Dezerty'    => 'bi-star',
+    'Káva'      => 'bi-cup-hot',
+    'Čaj'       => ' bi-cup-hot-fill',
+    'Snídaně'   => 'bi-egg-fried',
+    'Palačinky' => 'bi-circle',
+    'Dezerty'   => 'bi-star',
     // en
     'Coffee'    => 'bi-cup-hot',
-    'Tea (cup/teapot)' => 'bi-cup-hot-fill',
+    'Tea'       => 'bi-cup-hot-fill',
     'Breakfast' => 'bi-egg-fried',
     'Pancakes'  => 'bi-circle',
     'Desserts'  => 'bi-star',
@@ -87,7 +83,7 @@ $icons = [
     <?php foreach ($menu as $category => $data): ?>
     <div class="menu-category">
       <h2 class="menu-category-title">
-        <i class="bi <?= $icons[$category] ?? 'bi-dot' ?>"></i>
+        <i class="bi <?= $icons[firstWord($category)] ?? 'bi-dot' ?>"></i>
         <?= e($category) ?>
       </h2>
 
@@ -104,7 +100,7 @@ $icons = [
       </div>
 
       <?php if ($data['note']): ?>
-      <p class="menu-category-note"><?= e($data['note']) ?></p>
+      <p class="menu-category-note">*** <?= e($data['note']) ?></p>
       <?php endif; ?>
     </div>
     <?php endforeach; ?>
