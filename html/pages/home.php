@@ -88,7 +88,7 @@
         <i class="bi bi-geo-alt"></i>
         <div>
           <div class="ci-label"><?= t('contacts_address') ?></div>
-          <div class="ci-value">Vinohradská 208/14, Praha</div>
+          <div class="ci-value">Vinohradská 208/14, Praha 2 – Vinohrady</div>
         </div>
       </div>
       <div class="contact-item">

@@ -10,7 +10,7 @@ return [
     'hero_city'     => 'Прага · Praha · Prague',
     'hero_title'    => 'Art Café',
     'hero_subtitle' => 'Thirteen',
-    'hero_tagline'   => 'Where art meets coffee',
+    'hero_tagline'   => 'Everyone will get lucky here',
     'hero_btn_menu'  => 'What we offer',
     'hero_btn_find'  => 'How to find us',
 
@@ -38,7 +38,7 @@ return [
     'contacts_title'    => 'How to find us',
     'contacts_address'  => 'Address',
     'contacts_hours'    => 'Opening hours',
-    'contacts_hours_val'=> 'Mon–Fri: 8:00 – 22:00<br>Sat–Sun: 9:00 – 23:00',
+    'contacts_hours_val'=> 'Mon–Fri: 7:00 – 19:00<br>Sat–Sun: 9:00 – 17:00',
     'contacts_phone'    => 'Phone',
     'contacts_email'    => 'Email',
     'contacts_map'      => 'Map · Google Maps',

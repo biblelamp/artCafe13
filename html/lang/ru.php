@@ -10,7 +10,7 @@ return [
     'hero_city'     => 'Прага · Praha · Prague',
     'hero_title'    => 'Арт Кафе',
     'hero_subtitle' => 'Тринадцать',
-    'hero_tagline'   => 'Место, где искусство встречает кофе',
+    'hero_tagline'   => 'Здесь повезёт каждому',
     'hero_btn_menu'  => 'Что мы предлагаем',
     'hero_btn_find'  => 'Как нас найти',
 
@@ -38,7 +38,7 @@ return [
     'contacts_title'    => 'Как нас найти',
     'contacts_address'  => 'Адрес',
     'contacts_hours'    => 'Часы работы',
-    'contacts_hours_val'=> 'Пн–Пт: 8:00 – 22:00<br>Сб–Вс: 9:00 – 23:00',
+    'contacts_hours_val'=> 'Пн–Пт: 7:00 – 19:00<br>Сб–Вс: 9:00 – 17:00',
     'contacts_phone'    => 'Телефон',
     'contacts_email'    => 'Email',
     'contacts_map'      => 'Карта · Google Maps',

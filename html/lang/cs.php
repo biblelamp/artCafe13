@@ -10,7 +10,7 @@ return [
     'hero_city'     => 'Прага · Praha · Prague',
     'hero_title'    => 'Art Café',
     'hero_subtitle' => 'Třináct',
-    'hero_tagline'   => 'Místo, kde se umění setkává s kávou',
+    'hero_tagline'   => 'Zde má štěstí každý',
     'hero_btn_menu'  => 'Co nabízíme',
     'hero_btn_find'  => 'Jak nás najít',
 
@@ -38,7 +38,7 @@ return [
     'contacts_title'    => 'Jak nás najít',
     'contacts_address'  => 'Adresa',
     'contacts_hours'    => 'Otevírací doba',
-    'contacts_hours_val'=> 'Po–Pá: 8:00 – 22:00<br>So–Ne: 9:00 – 23:00',
+    'contacts_hours_val'=> 'Po–Pá: 7:00 – 19:00<br>So–Ne: 9:00 – 17:00',
     'contacts_phone'    => 'Telefon',
     'contacts_email'    => 'E-mail',
     'contacts_map'      => 'Mapa · Google Maps',
