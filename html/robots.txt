@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artcafe13.cz/sitemap.xml
