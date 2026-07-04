@@ -38,7 +38,7 @@ return [
     'contacts_title'    => 'Jak nás najít',
     'contacts_address'  => 'Adresa',
     'contacts_hours'    => 'Otevírací doba',
-    'contacts_hours_val'=> 'Po–Pá: 7:00 – 19:00<br>So–Ne: 9:00 – 17:00',
+    'contacts_hours_val'=> 'Po–So: 10:00 – 21:00<br>Ne: zavřeno',
     'contacts_phone'    => 'Telefon',
     'contacts_email'    => 'E-mail',
     'contacts_map'      => 'Mapa · Google Maps',
@@ -50,5 +50,5 @@ return [
     'gallery_photo_alt' => 'Foto Art Café 13',
 
     // Footer
-    'footer_copy'   => '© 2025 Art Café 13 · Praha · Všechna práva vyhrazena',
+    'footer_copy'   => '© 2026 Art Café 13 · Praha · Všechna práva vyhrazena',
 ];

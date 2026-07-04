@@ -38,7 +38,7 @@ return [
     'contacts_title'    => 'Как нас найти',
     'contacts_address'  => 'Адрес',
     'contacts_hours'    => 'Часы работы',
-    'contacts_hours_val'=> 'Пн–Пт: 7:00 – 19:00<br>Сб–Вс: 9:00 – 17:00',
+    'contacts_hours_val'=> 'Пн–Cб: 10:00 – 21:00<br>Вс: выходной',
     'contacts_phone'    => 'Телефон',
     'contacts_email'    => 'Email',
     'contacts_map'      => 'Карта · Google Maps',
@@ -50,5 +50,5 @@ return [
     'gallery_photo_alt' => 'Фото Арт Кафе 13',
 
     // Footer
-    'footer_copy'   => '© 2025 Арт Кафе 13 · Praha · Все права защищены',
+    'footer_copy'   => '© 2026 Арт Кафе 13 · Praha · Все права защищены',
 ];
