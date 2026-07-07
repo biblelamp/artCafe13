@@ -3,7 +3,7 @@
 
 ## Базовая настройка веб-сервера
 
-### Установка файрволла
+### Установка Firewall
 
 ```bash
 # Проверить, установлен ли firewalld
@@ -17,4 +17,11 @@ sudo systemctl enable --now firewalld
 
 # Проверяем статус
 sudo systemctl status firewalld
+```
+### Настройка Firewall
+
+```bash
+sudo firewall-cmd --permanent --add-service={http,https,ssh}
+sudo firewall-cmd --reload
+sudo firewall-cmd --list-all
 ```
