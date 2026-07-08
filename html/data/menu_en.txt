@@ -1,43 +1,72 @@
 Coffee
-* Espresso – 60 czk
-* Double espresso – 65 czk
-* Ristretto – 60 czk
-* Americano – 70 czk
-* Cappuccino – 80 czk
-* Latte – 80 czk
-* Flat white – 90 czk
-* Frappé – 70 czk
-* Cocoa with milk – 70 czk
-* «Angel's Choice»*** (vanilla, milk, cream) – 90 czk
-* «Devil's Choice»*** (cinnamon, cardamom, black pepper) – 90 czk
-* OMNIA 13*** (cardamom, cinnamon, cloves, orange zest, vanilla) – 100 czk
-*** These drinks are prepared in a cezve
+* Espresso – 59 czk
+* Double espresso – 69 czk
+* Americano – 75 czk
+* Cappuccino (small/large) – 79/99 czk
+* Macchiato – 75 czk
+* Latte – 88 czk
+* Flat white – 89 czk
+* Frappé – 69 czk
+* Arabic coffee – 85 czk
 
-Tea (cup/teapot)
-* Black – 50/100 czk
-* Green – 50/100 czk
-* Black with bergamot – 60/120 czk
-* Green with jasmine – 60/120 czk
-* Herbal (lemon balm, chamomile, mint) – 50/100 czk
-* Fruit & berry (lemon with ginger, rosehip) – 50/100 czk
-* Matcha latte – 90 czk
+Other drinks
+* Tea (cup/teapot) – 50/100 czk
+* Coca-Cola 0.33 l – 60 czk
+* Pepsi 0.33 l – 55 czk
+* Juice – 60 czk
+* Lemonade – 70 czk
+* Virgin mojito – 85 czk
+* Milkshake – 80 czk
+* Water – 25 czk
 
-Breakfast
-* Avocado toast with fried egg – 190 czk
-* Hummus toast with fried egg – 180 czk
-* Omelette with salad – 180 czk
-* Salad with mozzarella – 170 czk
+Alcoholic drinks
+* Beer – 55 czk
+* Božkov Republica Exclusive 50 ml – 80 czk
+* White rum 50 ml – 85 czk
+* Mojito 400 ml – 135 czk
+* Cuba Libre 400 ml – 135 czk
+* Dry wine (white/red) 100 ml – 40 czk
+* Prosecco 100 ml – 50 czk
 
-Pancakes
-* Angel Classic (with butter and sour cream) – 95 czk
-* Angel Soft (with butter, cottage cheese and sour cream) – 115 czk
-* Devil Chicken (with butter, chicken and vegetables) – 125 czk
-* Devil Cheese (with butter, mozzarella and vegetables) – 115 czk
-* Devil Fish (with butter, tuna and vegetables) – 115 czk
-*** add to your dish: sour cream, yogurt, jam, hummus – 20 czk
+Breakfast & Food
+* English breakfast (575 g) – 329 czk
+** 2 fried eggs, bacon, 2 sausages, beans in tomato sauce, 2 slices of toast, cucumber, tomato, leaf salad, dressing, butter (1,3,7,10)
+* Egg breakfast (325 g) – 219 czk
+** Fresh vegetable salad, cucumber and tomatoes, 2 slices of toast, butter (1,3,7)
+* Gyros (365 g) – 229 czk
+** Chicken, fresh vegetable salad, cucumber and tomatoes, 2 slices of toast, butter (7)
 
-Desserts
-* ANDEL CLOUD/flourless cheesecake – 85 czk
-* APPLE STORY/apple pie – 85 czk
-* SECRET CARROT/carrot cake – 80 czk
-* Dessert of the day – 85 czk
+Breakfast extras
+* Crispy bacon – 50 czk
+* Avocado – 55 czk
+* Cheese – 30 czk
+* Sautéed mushrooms – 40 czk
+
+Savoury pancakes
+* Salmon and avocado pancakes – 229 czk
+** fresh avocado, salted salmon, cream cheese, sour cream (1,3,4,7)
+* Pulled chicken pancakes – 189 czk
+** boiled chicken, cream cheese / sour cream, herbs (1,3,7)
+
+Sweet pancakes
+* Banana and Nutella pancakes – 179 czk
+** a sweet combination of fresh bananas and Nutella chocolate spread (1,3,7,8)
+* Pancakes with sweet curd cheese – 179 czk
+** smooth sweet curd cheese, sour cream, icing sugar (1,3,7)
+* Pancakes with jam and sour cream – 169 czk
+** fruit jam, sour cream (1,3,7)
+* Pancakes with caramelised apples – 185 czk
+** apples sautéed in butter with sugar (1,3,7)
+
+Extras
+* Fruit jam – 30 czk
+* Sour cream (7) – 30 czk
+* Fresh banana – 29 czk
+* Sweet curd cheese (7) – 35 czk
+* Nutella (6,7,8) – 35 czk
+
+Homemade desserts
+* Sharlotka (apple cake) – from 80 czk
+* Traditional curd cheese cake – from 80 czk
+* Homemade cheesecake – from 80 czk
+* Chocolate truffle cake – from 80 czk

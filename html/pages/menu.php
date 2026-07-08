@@ -16,10 +16,16 @@ function parseMenu(string $file): array {
         $line = trim($line);
 
         if (str_starts_with($line, '***')) {
-            // Примечание к категории (проверяем раньше, чем обычный '*',
+            // Примечание к категории (проверяем раньше, чем '**' и '*',
             // иначе строки вида "*** ... – 20 czk" ошибочно распознаются как товар)
             if ($current !== null) {
                 $categories[$current]['note'] = trim(ltrim($line, '* '));
+            }
+        } elseif (str_starts_with($line, '**')) {
+            // Описание (состав) предыдущей позиции
+            if ($current !== null && !empty($categories[$current]['items'])) {
+                $last = array_key_last($categories[$current]['items']);
+                $categories[$current]['items'][$last]['note'] = trim(ltrim($line, '* '));
             }
         } elseif (str_starts_with($line, '*')) {
             // Позиция меню
@@ -30,13 +36,13 @@ function parseMenu(string $file): array {
                     $categories[$current]['items'][] = [
                         'name'  => trim($m[1]),
                         'price' => trim($m[2]),
-                        'note'  => false,
+                        'note'  => null,
                     ];
                 } else {
                     $categories[$current]['items'][] = [
                         'name'  => $text,
                         'price' => '',
-                        'note'  => false,
+                        'note'  => null,
                     ];
                 }
             }
@@ -51,26 +57,41 @@ function parseMenu(string $file): array {
 
 $menu = parseMenu($menuFile);
 
-// Иконки для категорий
+// Бокал вина: в Bootstrap Icons такой иконки нет, поэтому свой SVG
+$wineGlass = '<svg width=".9em" height=".9em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.125em" aria-hidden="true"><path d="M4 1.5h8l.4 3.5a4.4 4.4 0 0 1-8.8 0L4 1.5zM3.8 5h8.4M8 9.5v5M5 14.5h6"/></svg>';
+
+// Иконки для категорий (ключ — полное название категории из .txt)
 $icons = [
     // ru
-    'Кофе'     => 'bi-cup-hot',
-    'Чай'      => 'bi-cup-hot-fill',
-    'Завтраки' => 'bi-egg-fried',
-    'Блины'    => 'bi-circle',
-    'Десерты'  => 'bi-star',
+    'Кофе'                => 'bi-cup-hot',
+    'Другие напитки'      => 'bi-cup-straw',
+    'Алкогольные напитки' => $wineGlass,
+    'Завтраки и еда'      => 'bi-egg-fried',
+    'Добавки к завтраку'  => 'bi-plus-circle',
+    'Соленые блины'       => 'bi-circle',
+    'Сладкие блины'       => 'bi-heart',
+    'Дополнительно'       => 'bi-plus-circle',
+    'Домашние десерты'    => 'bi-star',
     // cs
-    'Káva'      => 'bi-cup-hot',
-    'Čaj'       => ' bi-cup-hot-fill',
-    'Snídaně'   => 'bi-egg-fried',
-    'Palačinky' => 'bi-circle',
-    'Dezerty'   => 'bi-star',
+    'Káva'                => 'bi-cup-hot',
+    'Další nápoje'        => 'bi-cup-straw',
+    'Alkoholické nápoje'  => $wineGlass,
+    'Snídaně & Jídlo'     => 'bi-egg-fried',
+    'Doplňky ke snídani'  => 'bi-plus-circle',
+    'Slané palačinky'     => 'bi-circle',
+    'Sladké palačinky'    => 'bi-heart',
+    'Extra přílohy'       => 'bi-plus-circle',
+    'Domácí dezerty'      => 'bi-star',
     // en
-    'Coffee'    => 'bi-cup-hot',
-    'Tea'       => 'bi-cup-hot-fill',
-    'Breakfast' => 'bi-egg-fried',
-    'Pancakes'  => 'bi-circle',
-    'Desserts'  => 'bi-star',
+    'Coffee'              => 'bi-cup-hot',
+    'Other drinks'        => 'bi-cup-straw',
+    'Alcoholic drinks'    => $wineGlass,
+    'Breakfast & Food'    => 'bi-egg-fried',
+    'Breakfast extras'    => 'bi-plus-circle',
+    'Savoury pancakes'    => 'bi-circle',
+    'Sweet pancakes'      => 'bi-heart',
+    'Extras'              => 'bi-plus-circle',
+    'Homemade desserts'   => 'bi-star',
 ];
 ?>
 
@@ -83,7 +104,12 @@ $icons = [
     <?php foreach ($menu as $category => $data): ?>
     <div class="menu-category">
       <h2 class="menu-category-title">
-        <i class="bi <?= $icons[firstWord($category)] ?? 'bi-dot' ?>"></i>
+        <?php $icon = $icons[$category] ?? 'bi-dot'; ?>
+        <?php if (str_starts_with($icon, '<svg')): ?>
+          <i class="bi"><?= $icon ?></i>
+        <?php else: ?>
+          <i class="bi <?= $icon ?>"></i>
+        <?php endif; ?>
         <?= e($category) ?>
       </h2>
 
@@ -96,6 +122,9 @@ $icons = [
           <span class="menu-item-price"><?= e($item['price']) ?></span>
           <?php endif; ?>
         </div>
+        <?php if ($item['note']): ?>
+        <p class="menu-item-desc" style="margin:0 0 .6rem; font-size:.85em; opacity:.7;"><?= e($item['note']) ?></p>
+        <?php endif; ?>
         <?php endforeach; ?>
       </div>
 
